@@ -1,7 +1,7 @@
 # Bloque 1 -  Fundamentos del desarrollo Web
 ## Cliente - Servidor
-Cliente: programa, dispostivo o usuario que realiza una petición
-* Ejemplos:
+* Cliente: programa, dispostivo o usuario que realiza una petición
+Ejemplos:
 1. Navegador cuando entra a una web
 2. Filezilla cuando realiza una conexión
 3. Mi ordenador cuando cuando se conecta a una IP por SSH
